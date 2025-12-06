@@ -1,0 +1,3 @@
+[submodule "UniMERNet"]
+	path = UniMERNet
+	url = https://github.com/avaziman/UniMERNet
